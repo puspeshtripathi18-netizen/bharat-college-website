@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bharat College of Arts & Commerce</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== Reset & Body ===== */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Poppins',sans-serif;scroll-behavior:smooth;background:#f4f6f9;}
+a{text-decoration:none;}
+img{max-width:100%;border-radius:8px;}
+/* ===== Header ===== */
+header{position:sticky;top:0;background:#002147;color:white;display:flex;justify-content:space-between;align-items:center;padding:15px 40px;z-index:1000;box-shadow:0 3px 6px rgba(0,0,0,0.2);}
+header .logo{font-size:22px;font-weight:700;}
+nav a{margin-left:25px;color:white;font-weight:500;transition:0.3s;}
+nav a:hover{color:#ffb703;}
+/* ===== Hero ===== */
+.hero{background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url('https://source.unsplash.com/1600x700/?college,campus') center/cover no-repeat;color:white;text-align:center;padding:140px 20px;}
+.hero h1{font-size:42px;margin-bottom:15px;animation:fadeInDown 1s;}
+.hero p{font-size:20px;margin-bottom:25px;animation:fadeInUp 1s;}
+.btn{background:#ffb703;color:black;padding:14px 30px;border-radius:5px;font-weight:600;transition:0.3s;}
+.btn:hover{background:#f4a300;}
+@keyframes fadeInDown{0%{opacity:0;transform:translateY(-30px);}100%{opacity:1;transform:translateY(0);}}
+@keyframes fadeInUp{0%{opacity:0;transform:translateY(30px);}100%{opacity:1;transform:translateY(0);}}
+/* ===== Sections ===== */
+section{padding:80px 20px;text-align:center;}
+h2{color:#002147;margin-bottom:25px;position:relative;font-size:32px;}
+h2::after{content:'';display:block;width:80px;height:4px;background:#ffb703;margin:10px auto 0;border-radius:2px;}
+/* ===== Cards ===== */
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:25px;}
+.card{background:white;padding:25px;border-radius:12px;width:260px;box-shadow:0 8px 20px rgba(0,0,0,0.15);transition:0.4s;cursor:pointer;}
+.card:hover{transform:translateY(-10px);box-shadow:0 12px 25px rgba(0,0,0,0.25);}
+.card i{font-size:36px;color:#ffb703;margin-bottom:15px;display:block;}
+/* ===== Forms ===== */
+form input,form textarea,form button{width:90%;padding:12px;margin:8px;border-radius:6px;border:1px solid #ccc;font-size:16px;}
+form button{background:#002147;color:white;border:none;font-weight:600;cursor:pointer;transition:0.3s;}
+form button:hover{background:#ffb703;color:black;}
+#msg,#result{margin-top:12px;font-weight:600;color:#002147;}
+/* ===== Gallery ===== */
+.gallery{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.gallery img{width:300px;height:200px;object-fit:cover;transition:0.3s;}
+.gallery img:hover{transform:scale(1.05);}
+/* ===== Footer ===== */
+footer{background:#002147;color:white;padding:40px 20px;text-align:center;}
+footer .social a{margin:0 12px;color:white;font-size:20px;transition:0.3s;}
+footer .social a:hover{color:#ffb703;}
+/* ===== Responsive ===== */
+@media(max-width:900px){.cards{flex-direction:column;align-items:center;}.hero h1{font-size:32px;}.hero p{font-size:16px;}}
+
+/* ===== AI Chatbot Styles ===== */
+#chatbotBtn{position:fixed;bottom:25px;right:25px;background:#ffb703;color:black;border:none;border-radius:50%;width:60px;height:60px;font-size:28px;cursor:pointer;z-index:1001;box-shadow:0 4px 12px rgba(0,0,0,0.3);}
+#chatbotWindow{position:fixed;bottom:95px;right:25px;width:320px;height:400px;background:white;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,0.3);display:none;flex-direction:column;overflow:hidden;z-index:1001;}
+#chatbotHeader{background:#002147;color:white;padding:12px;font-weight:600;}
+#chatbotMessages{flex:1;padding:12px;overflow-y:auto;font-size:14px;}
+#chatbotInput{display:flex;border-top:1px solid #ccc;}
+#chatbotInput input{flex:1;padding:10px;border:none;font-size:14px;}
+#chatbotInput button{padding:10px;background:#ffb703;border:none;cursor:pointer;font-weight:600;}
+.message{margin:8px 0;padding:8px 10px;border-radius:6px;max-width:80%;}
+.userMsg{background:#002147;color:white;margin-left:auto;}
+.botMsg{background:#f4f4f4;color:black;margin-right:auto;}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Bharat College of Arts & Commerce</div>
+<nav>
+<a href="#about">About</a>
+<a href="#courses">Courses</a>
+<a href="#facilities">Facilities</a>
+<a href="#admissions">Admissions</a>
+<a href="#results">Results</a>
+<a href="#portal">Portal</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Bharat College of Arts & Commerce</h1>
+<p>Affiliated to University of Mumbai | NAAC Re‑Accredited B++ Grade</p>
+<a href="#admissions" class="btn">Apply Now</a>
+</section>
+
+<section id="about">
+<h2>About the College</h2>
+<p>Bharat College of Arts & Commerce, Badlapur (W), Thane, Maharashtra, is permanently affiliated to the University of Mumbai and re-accredited by NAAC with B++ Grade. Our mission is to provide quality education with focus on academic excellence and holistic development.</p>
+</section>
+
+<section id="courses">
+<h2>Courses Offered</h2>
+<div class="cards">
+<div class="card"><b>B.Com</b><br>Commerce (Aided & Self-Finance)</div>
+<div class="card"><b>BMS</b><br>Bachelor of Management Studies</div>
+<div class="card"><b>B.Sc</b><br>Computer Science</div>
+<div class="card"><b>B.Sc</b><br>Information Technology</div>
+<div class="card"><b>Certificate Courses</b><br>GST, Tally, Digital Marketing, Banking & Finance</div>
+</div>
+</section>
+
+<section id="facilities">
+<h2>Facilities</h2>
+<div class="cards">
+<div class="card"><i>📚</i>Library with Digital Section</div>
+<div class="card"><i>💻</i>Computer Labs</div>
+<div class="card"><i>🏟️</i>Sports & Gymkhana</div>
+<div class="card"><i>🎨</i>Cultural & NSS Activities</div>
+<div class="card"><i>🖥️</i>Smart Classrooms & Seminar Halls</div>
+</div>
+</section>
+
+<section id="admissions">
+<h2>Admissions</h2>
+<form id="admissionForm">
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email" required>
+<input type="text" placeholder="Course Interested" required>
+<button type="submit">Submit Application</button>
+</form>
+<p id="msg"></p>
+</section>
+
+<section id="results">
+<h2>Check Results</h2>
+<form id="resultForm">
+<input type="text" placeholder="Enter Student ID" required>
+<button type="submit">Check Result</button>
+</form>
+<p id="result"></p>
+</section>
+
+<section id="portal" class="dashboard">
+<h2>Student & Teacher Portal</h2>
+<div class="cards">
+<div class="card">Student Dashboard<br>Attendance, Assignments, Results</div>
+<div class="card">Teacher Dashboard<br>Upload Notes, Enter Marks</div>
+<div class="card">Admin Panel<br>Manage Courses & Notices</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Gallery</h2>
+<div class="gallery">
+<!-- Replace these placeholders with actual college photo URLs -->
+<img src="https://www.bharatcollege.in/images/gallery1.jpg" alt="Bharat College Campus">
+<img src="https://www.bharatcollege.in/images/gallery2.jpg" alt="College Event Photo">
+<img src="https://www.bharatcollege.in/images/gallery3.jpg" alt="Classroom Photo">
+<img src="https://www.bharatcollege.in/images/gallery4.jpg" alt="Library Photo">
+<img src="https://www.bharatcollege.in/images/gallery5.jpg" alt="Computer Lab Photo">
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p><b>Address:</b> Hendrepada, Kulgaon, Badlapur (W), Thane – 421503, Maharashtra</p>
+<p><b>Phone:</b> +91‑9607971919</p>
+<p><b>Email:</b> bharatcollege@gmail.com</p>
+<br>
+<iframe src="https://maps.google.com/maps?q=Badlapur%20West&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+<footer>
+<p>© 2026 Bharat College of Arts & Commerce | All Rights Reserved</p>
+<div class="social">
+<a href="#">📘</a>
+<a href="#">🐦</a>
+<a href="#">📸</a>
+</div>
+</footer>
+
+<!-- ===== AI Chatbot ===== -->
+<button id="chatbotBtn">🤖</button>
+<div id="chatbotWindow">
+<div id="chatbotHeader">Bharat College AI Assistant</div>
+<div id="chatbotMessages"></div>
+<div id="chatbotInput">
+<input type="text" id="chatInput" placeholder="Ask anything...">
+<button onclick="sendMessage()">Send</button>
+</div>
+</div>
+
+<script>
+// ===== Forms =====
+document.getElementById("admissionForm").addEventListener("submit",function(e){
+  e.preventDefault(); 
+  document.getElementById("msg").innerText="Application Submitted Successfully!"; 
+  this.reset();
+});
+
+document.getElementById("resultForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  let id=this.querySelector("input").value;
+  let sample={"2001":"B.Com - Pass","2002":"BMS - Distinction"};
+  document.getElementById("result").innerText=sample[id]||"Result Not Found";
+});
+
+// ===== Chatbot =====
+const chatbotBtn=document.getElementById("chatbotBtn");
+const chatbotWindow=document.getElementById("chatbotWindow");
+const chatbotMessages=document.getElementById("chatbotMessages");
+
+chatbotBtn.addEventListener("click",()=>{chatbotWindow.style.display=chatbotWindow.style.display==='flex'?'none':'flex'; chatbotWindow.style.flexDirection='column';});
+
+async function sendMessage(){
+  let input=document.getElementById("chatInput");
+  let msg=input.value.trim();
+  if(!msg) return;
+  displayMessage(msg,'userMsg'); 
+  input.value=''; 
+  displayMessage("Typing...",'botMsg');
+
+  // Call backend API (Node.js or Python) to safely use OpenAI API key
+  try{
+    const res = await fetch('/chat',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({message: msg})
+    });
+    const data = await res.json();
+    const lastBot = chatbotMessages.querySelector('.botMsg:last-child');
+    lastBot.innerText = data.reply;
+    chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+  } catch(err){
+    const lastBot = chatbotMessages.querySelector('.botMsg:last-child');
+    lastBot.innerText = "Sorry, AI is not responding.";
+  }
+}
+
+function displayMessage(msg,className){
+  let div=document.createElement('div');
+  div.className='message '+className;
+  div.innerText=msg;
+  chatbotMessages.appendChild(div);
+  chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+}
+</script>
+
+</body>
+</html>
